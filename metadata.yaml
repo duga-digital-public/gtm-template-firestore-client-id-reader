@@ -1,0 +1,5 @@
+homepage: "https://dugadigital.com"
+documentation: "https://github.com/duga-digital-public/gtm-template-firestore-client-id-reader#readme"
+versions:
+  - sha: dca7efbbfe2e3f7e60517274fc6139e77f22a204
+    changeNotes: Initial release.
